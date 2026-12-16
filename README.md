@@ -1,1 +1,3 @@
-# atom-city
+# Atom City 1959
+Protótipo WebGL2. Publique os arquivos na raiz de um repositório GitHub, Settings > Pages > Deploy from a branch > main / root. Não precisa compilar. Localmente, use servidor HTTP estático; file:// pode bloquear módulos. Internet necessária para CDN gratuito Three.js. Seed via ?seed=1959. WASD, Shift, mouse, Esc, P captura PNG. Menu ajusta hora, FOV, exposição e resolução.
+Implementado: PBR Three.js, IBL sintético, sombra única PCF, bloom, ACES, céu GLSL, neblina, instancing, colisões simples. Não implementado: WebGPU, renderizador próprio, clustered, CSM, SSAO, SSR, TAA, DOF, motion blur, volumetria, LOD/BVH, interiores, áudio, touch, elevadores e demais efeitos avançados. Não é fotorrealista. Sem teste de execução gráfica ou benchmark.
